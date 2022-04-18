@@ -40,6 +40,20 @@ team-05
 ```
 
 </details>
+<details>
+<summary>스프링 부트 프로젝트 개요</summary>
+
+```
+Project Build Tool : Gradle
+Spring Boot : 2.6.6 Version
+Language : Java 11
+Packaging : Jar
+Dependencies : Spring Web, Spring Data JDBC, Lombok, MySQL Driver
+IDE : IntelliJ
+Database : MySQL
+```
+
+</details>
 
 ---
 
