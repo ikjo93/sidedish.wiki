@@ -23,9 +23,9 @@
 
 ---
 
-### Project
+### 프로젝트 구성
 <details>
-<summary>Tree</summary>
+<summary>디렉토리 구조</summary>
 
 ```
 team-05
