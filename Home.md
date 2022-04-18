@@ -25,7 +25,7 @@
 
 ### 🔑 프로젝트 구성
 <details>
-<summary>프로젝트 디렉토리 구조</summary>
+<summary>전체 프로젝트 디렉토리 구조</summary>
 
 ```
 team-05
@@ -41,7 +41,7 @@ team-05
 
 </details>
 <details>
-<summary>스프링 부트 프로젝트 개요</summary>
+<summary>백엔드(스프링 부트) 프로젝트 개요</summary>
 
 ```
 Project Build Tool : Gradle
