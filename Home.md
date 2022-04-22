@@ -28,15 +28,62 @@
 <summary>전체 프로젝트 디렉토리 구조</summary>
 
 ```
-team-05
- │
- ├── BE
- │     └── ...
- │                     
- ├── FE
- │     └── ...
- │          
- ├── README.md
+.
+|-- BE
+|   |-- build
+|   |   |-- classes
+|   |   |   `-- java
+|   |   |       `-- main
+|   |   |           `-- com
+|   |   |               `-- sidedish
+|   |   |                   |-- controller
+|   |   |                   |-- domain
+|   |   |                   |-- dto
+|   |   |                   |-- mapper
+|   |   |                   |-- repository
+|   |   |                   `-- service
+|   |   |-- generated
+|   |   |   `-- sources
+|   |   |       |-- annotationProcessor
+|   |   |       |   `-- java
+|   |   |       |       `-- main
+|   |   |       `-- headers
+|   |   |           `-- java
+|   |   |               `-- main
+|   |   |-- resources
+|   |   |   `-- main
+|   |   |       |-- static
+|   |   |       `-- templates
+|   |   `-- tmp
+|   |       `-- compileJava
+|   |-- gradle
+|   |   `-- wrapper
+|   `-- src
+|       |-- main
+|       |   |-- java
+|       |   |   `-- com
+|       |   |       `-- sidedish
+|       |   |           |-- controller
+|       |   |           |-- domain
+|       |   |           |-- dto
+|       |   |           |-- mapper
+|       |   |           |-- repository
+|       |   |           `-- service
+|       |   `-- resources
+|       |       |-- static
+|       |       `-- templates
+|       `-- test
+|           `-- java
+|               `-- com
+|                   `-- sidedish
+`-- fe
+    |-- public
+    `-- src
+        |-- Component
+        |   |-- Header
+        |   `-- Main
+        `-- Styles
+
 ```
 
 </details>
