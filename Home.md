@@ -116,3 +116,9 @@ Database : MySQL
 
 + <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-3beaaaa1a2e6486f90973664a7c1a213">구현 결과물 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
+
+---
+
+### 회의록
+
++ <a href="https://jinjeonimum.notion.site/SIDE-DISH-2d533d2cf8a34164826840f697dd5682">회의록 확인하기(클릭)</a><br/>
