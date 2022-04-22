@@ -61,7 +61,6 @@ Database : MySQL
 
 + <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-API-Description-1b9403a482f941f0a3f6386293ac940b">API 명세서 확인하기(클릭)</a><br/>
 + <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-ERD-f9458cd5141b46389680aa74ae272fb2">데이터 베이스 ERD 확인하기(클릭)</a><br/>
-+ <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-Flow-Chart-630aa6ec045d442d8922eb1d554450de">스프링 웹 앱 플로우 차트 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
 
 ---
