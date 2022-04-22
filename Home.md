@@ -119,6 +119,6 @@ Database : MySQL
 
 ---
 
-### 회의록
+### ✨ 회의록
 
 + <a href="https://jinjeonimum.notion.site/SIDE-DISH-2d533d2cf8a34164826840f697dd5682">회의록 확인하기(클릭)</a><br/>
