@@ -24,69 +24,7 @@
 ---
 
 ### 🔑 프로젝트 구성
-<details>
-<summary>전체 프로젝트 디렉토리 구조</summary>
 
-```
-.
-|-- BE
-|   |-- build
-|   |   |-- classes
-|   |   |   `-- java
-|   |   |       `-- main
-|   |   |           `-- com
-|   |   |               `-- sidedish
-|   |   |                   |-- controller
-|   |   |                   |-- domain
-|   |   |                   |-- dto
-|   |   |                   |-- mapper
-|   |   |                   |-- repository
-|   |   |                   `-- service
-|   |   |-- generated
-|   |   |   `-- sources
-|   |   |       |-- annotationProcessor
-|   |   |       |   `-- java
-|   |   |       |       `-- main
-|   |   |       `-- headers
-|   |   |           `-- java
-|   |   |               `-- main
-|   |   |-- resources
-|   |   |   `-- main
-|   |   |       |-- static
-|   |   |       `-- templates
-|   |   `-- tmp
-|   |       `-- compileJava
-|   |-- gradle
-|   |   `-- wrapper
-|   `-- src
-|       |-- main
-|       |   |-- java
-|       |   |   `-- com
-|       |   |       `-- sidedish
-|       |   |           |-- controller
-|       |   |           |-- domain
-|       |   |           |-- dto
-|       |   |           |-- mapper
-|       |   |           |-- repository
-|       |   |           `-- service
-|       |   `-- resources
-|       |       |-- static
-|       |       `-- templates
-|       `-- test
-|           `-- java
-|               `-- com
-|                   `-- sidedish
-`-- fe
-    |-- public
-    `-- src
-        |-- Component
-        |   |-- Header
-        |   `-- Main
-        `-- Styles
-
-```
-
-</details>
 <details>
 <summary>백엔드(스프링 부트) 프로젝트 개요</summary>
 
@@ -104,16 +42,16 @@ Database : MySQL
 
 ---
 
+### ⭐ 프로젝트 아키텍쳐
+> ![image](https://user-images.githubusercontent.com/82401504/165893834-6b1c0110-c222-4817-9f27-2c8ae34c1c37.png)
+
+---
+
 ### 🛠 백엔드 관련 문서
 
 + <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-API-Description-1b9403a482f941f0a3f6386293ac940b">API 명세서 확인하기(클릭)</a><br/>
 + <a href="https://near-snipe-0de.notion.site/Team-5-Sidedish-ERD-f9458cd5141b46389680aa74ae272fb2">데이터 베이스 ERD 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
-
----
-
-### ⭐ 프로젝트 아키텍쳐
-> ![image](https://user-images.githubusercontent.com/82401504/165893834-6b1c0110-c222-4817-9f27-2c8ae34c1c37.png)
 
 ---
 
