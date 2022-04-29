@@ -23,10 +23,10 @@
 
 ---
 
-### 🔑 프로젝트 구성
+### 🔑 프로젝트 버전 관리
 
 <details>
-<summary>백엔드(스프링 부트) 프로젝트 개요</summary>
+<summary>백엔드(스프링 부트) 프로젝트 버전</summary>
 
 ```
 Project Build Tool : Gradle
