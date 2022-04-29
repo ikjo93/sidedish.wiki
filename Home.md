@@ -112,6 +112,11 @@ Database : MySQL
 
 ---
 
+### ⭐ 프로젝트 아키텍쳐
+> ![image](https://user-images.githubusercontent.com/82401504/165888902-da6fcf53-2812-4662-aeb6-d5f8aae8dd63.png)
+
+---
+
 ### ✨ 회의록
 
 + <a href="https://jinjeonimum.notion.site/SIDE-DISH-2d533d2cf8a34164826840f697dd5682">회의록 확인하기(클릭)</a><br/>
