@@ -113,7 +113,7 @@ Database : MySQL
 ---
 
 ### ⭐ 프로젝트 아키텍쳐
-> ![image](https://user-images.githubusercontent.com/82401504/165888902-da6fcf53-2812-4662-aeb6-d5f8aae8dd63.png)
+> ![image](https://user-images.githubusercontent.com/82401504/165892181-f9bcd7bb-9b4d-4675-a5d1-3e3ba4e4c68b.png)
 
 ---
 
